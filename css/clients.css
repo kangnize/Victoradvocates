@@ -1,0 +1,173 @@
+/* ============================
+   GLOBAL PAGE LAYOUT
+=============================== */
+body {
+    background: #f4f6fa;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ============================
+   SIDEBAR
+=============================== */
+.sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background: #0d6efd;
+    color: white;
+    padding: 25px;
+    box-shadow: 3px 0 12px rgba(0,0,0,0.08);
+}
+
+.sidebar h4 {
+    font-weight: 700;
+    margin-bottom: 28px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px 0;
+    color: #e7efff;
+    text-decoration: none;
+    font-size: 15px;
+    border-radius: 6px;
+    padding-left: 5px;
+    transition: 0.2s ease;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    color: #fff;
+    background: rgba(255,255,255,0.15);
+    padding-left: 12px;
+}
+
+/* ============================
+   MAIN CONTENT
+=============================== */
+.main-content {
+    padding: 35px;
+    width: 100%;
+}
+
+/* Page title */
+.page-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #1a1a1a;
+}
+
+/* ============================
+   SEARCH BAR + ADD BUTTON
+=============================== */
+.search-box input {
+    height: 48px;
+    border-radius: 50px;
+    border: 1px solid #d4d7de;
+    padding-left: 18px;
+    font-size: 15px;
+    transition: 0.2s ease;
+}
+
+.search-box input:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 6px rgba(13,110,253,0.2);
+}
+
+.add-btn {
+    background: #0d6efd;
+    color: white;
+    border-radius: 50px;
+    padding: 10px 24px;
+    font-size: 15px;
+    border: none;
+    transition: 0.2s ease;
+    font-weight: 500;
+}
+
+.add-btn:hover {
+    background: #0957d1;
+}
+
+/* ============================
+   TABLE STYLES
+=============================== */
+.table-container {
+    background: white;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.table thead {
+    background: #0d6efd;
+    color: white;
+}
+
+.table th {
+    font-weight: 600;
+    padding: 14px;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+.table td {
+    padding: 12px;
+    vertical-align: middle;
+    font-size: 15px;
+}
+
+/* Hover effect */
+.table tbody tr:hover {
+    background: #f1f5ff;
+    transition: 0.15s ease-in-out;
+}
+
+/* Action buttons */
+.btn-action {
+    padding: 6px 14px;
+    border-radius: 30px !important;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.btn-outline-primary:hover {
+    background: #0d6efd;
+    color: #fff;
+}
+
+.btn-outline-warning:hover {
+    background: #ffb000;
+    color: #fff;
+}
+
+.btn-outline-danger:hover {
+    background: #dc3545;
+    color: white;
+}
+
+/* ============================
+   MODAL IMPROVEMENT
+=============================== */
+.modal-content {
+    border-radius: 20px;
+    padding: 10px 2px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.modal-header {
+    background: #f8f9fc;
+    border-bottom: none;
+}
+
+.modal-footer {
+    border-top: none;
+}
+
+/* Input fields inside modal */
+.modal input {
+    border-radius: 10px;
+    height: 45px;
+}

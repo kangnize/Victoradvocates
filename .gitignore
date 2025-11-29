@@ -1,0 +1,37 @@
+# Environment files
+.env
+
+# Composer dependencies
+/vendor/
+
+# Node modules (if using Node for frontend build tools)
+node_modules/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# XAMPP / PHP specific
+*.pid
+*.sess
+*.swp
+*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Uploads / user files (if any)
+uploads/
+files/
+
+# Build/dist folders (if using frontend build tools)
+dist/
+build/
